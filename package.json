@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/liuyuekeng/fs-zipper#readme",
   "dependencies": {
-    "zip-stream": "^2.0.1"
+    "zip-stream": "^7.0.2"
   },
   "devDependencies": {
     "@types/node": "^11.9.5",
